@@ -1,0 +1,19 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net10.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="EFCore.NamingConventions" Version="10.0.1" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <!-- The provider's main branch, cloned next to this folder -->
+    <ProjectReference Include="..\couchbase-efcore-provider\src\Couchbase.EntityFrameworkCore\Couchbase.EntityFrameworkCore.csproj" />
+  </ItemGroup>
+
+</Project>
